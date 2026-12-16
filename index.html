@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Akshiti Patre — Business & Engineering portfolio featuring ten projects across supply chain planning, industrial analytics, automation, and business intelligence.">
+<title>Akshiti Patre | Business & Engineering Portfolio</title>
+<style>
+:root{color-scheme:light;--bg:#f7f7f2;--paper:#fff;--ink:#172b30;--muted:#526268;--line:#dce1dc;--green:#006c5f;--soft:#e6f0eb;--dark:#173d3a;--radius:12px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:105px}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid #ca8739;outline-offset:4px}button{font:inherit}img{max-width:100%;display:block}button,[hidden]{cursor:pointer}[hidden]{display:none!important}.wrap{max-width:1240px;padding-inline:48px;margin:0 auto}.skip{position:absolute;top:-100px;left:12px;background:white;padding:12px;z-index:10}.skip:focus{top:12px}
+header{border-bottom:1px solid var(--line);background:var(--bg)}.nav{display:flex;align-items:center;justify-content:space-between;min-height:78px;gap:24px}.brand{font-weight:750;font-size:20px;letter-spacing:-.7px}.navlinks{display:flex;gap:27px;align-items:center;font-size:14px;font-weight:600}.navlinks a:hover{color:var(--green)}.navlinks a:last-child{border:1px solid var(--line);border-radius:8px;padding:8px 13px}.hero{padding-block:85px 69px;display:grid;grid-template-columns:1.55fr .9fr;gap:66px;align-items:end}.eyebrow{font-size:13px;font-weight:700;letter-spacing:.07em;color:var(--green);margin:0 0 16px}.hero h1{font-size:clamp(54px,7vw,87px);line-height:.98;font-weight:750;letter-spacing:-.065em;margin:0 0 24px}.hero .headline{font-size:clamp(23px,3vw,34px);line-height:1.2;font-weight:550;letter-spacing:-.038em;max-width:680px;margin:0}.hero-copy{font-size:17px;color:var(--muted);max-width:670px;line-height:1.7;margin:24px 0 30px}.actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;gap:12px;font-weight:650;font-size:15px;padding:12px 19px;border-radius:8px;border:1px solid var(--line);background:white;transition:background .15s}.btn.primary{background:var(--dark);color:white;border-color:var(--dark)}.btn:hover{background:#e8eeea;color:var(--ink)}.btn.primary:hover{background:var(--green);color:white}.hero-side{background:var(--dark);color:#f6faf8;border-radius:var(--radius);padding:30px 28px}.hero-side h2{font-size:23px;margin:0 0 22px;letter-spacing:-.035em;font-weight:650}.facts{margin:0}.facts div{display:grid;grid-template-columns:95px 1fr;gap:13px;padding:16px 0;border-top:1px solid #42615d}.facts dt{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:#b7d5c9;font-weight:650}.facts dd{margin:0;font-size:14px;font-weight:500;line-height:1.6}.facts div:last-child{padding-bottom:0}
+main{padding-bottom:72px}.section{scroll-margin-top:24px}.projects-head{display:flex;justify-content:space-between;align-items:end;gap:20px;padding-top:37px;border-top:1px solid var(--line)}.section h2{font-size:clamp(30px,4vw,47px);letter-spacing:-.045em;line-height:1.1;margin:0 0 9px}.section-lead{color:var(--muted);max-width:670px;margin:0;font-size:16px}.project-count{font-size:14px;color:var(--muted);white-space:nowrap}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:23px 0 24px}.filters button{border:1px solid #c9d2cd;background:transparent;color:var(--ink);padding:8px 14px;border-radius:6px;font-size:14px;font-weight:650}.filters button[aria-pressed=true]{background:var(--dark);color:white;border-color:var(--dark)}.filters button:hover:not([aria-pressed=true]){background:var(--soft)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}.project{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .16s,transform .16s}.project:hover{box-shadow:0 10px 24px #172b3010;transform:translateY(-2px)}.visual{border-bottom:1px solid var(--line);background:#eaece8;display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;overflow:hidden;padding:0;position:relative}.visual img{width:100%;height:100%;object-fit:contain;object-position:center;background:#eaece8}.image-fallback{font-weight:600;color:var(--muted);font-size:14px;padding:20px}.project-body{padding:21px 21px 19px;flex:1;display:flex;flex-direction:column}.category{color:var(--green);font-size:12px;font-weight:700;letter-spacing:.035em;text-transform:uppercase;margin:0 0 7px}.project h3{font-size:22px;letter-spacing:-.035em;line-height:1.22;margin:0 0 7px;font-weight:680}.tech{font-size:12.5px;color:var(--muted);font-weight:650;margin:0 0 16px}.description{font-size:14px;margin:0 0 15px;line-height:1.6;color:#364a4e}.result{font-size:13px;line-height:1.58;margin:0 0 19px;color:#254942;background:#edf3ee;border-left:3px solid #8aafa0;padding:10px 12px}.project-link{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;font-weight:700;color:var(--green);padding-top:14px;border-top:1px solid var(--line);margin-top:auto}.project-link:hover{text-decoration:underline}.project-link span{font-size:17px}
+.about{margin-top:76px;padding-top:35px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1.15fr;gap:65px}.about-copy{font-size:16px;line-height:1.75;color:#364a4e;margin:20px 0 0}.skills{display:grid;grid-template-columns:1fr 1fr;column-gap:24px;row-gap:20px}.skill-group{border-top:1px solid var(--line);padding-top:14px}.skill-group h3{margin:0 0 8px;font-size:15px;letter-spacing:-.01em}.skill-group p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}.note{font-size:13px;color:var(--muted);padding:24px 0 0;margin-top:28px;border-top:1px solid var(--line)}footer{background:var(--dark);color:white}.footer{min-height:108px;display:flex;align-items:center;justify-content:space-between;gap:18px;font-size:14px}.footer p{margin:2px 0;color:#cee2d8}.footer a{border-bottom:1px solid #91b5a6;padding-bottom:3px;font-weight:600}
+@media(max-width:980px){.wrap{padding-inline:30px}.hero{gap:30px;padding-top:65px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.about{gap:35px}.facts div{grid-template-columns:75px 1fr}}@media(max-width:690px){.wrap{padding-inline:20px}.nav{min-height:67px;gap:12px}.brand{font-size:18px}.navlinks{gap:14px;font-size:13px}.navlinks a:last-child{display:none}.hero{grid-template-columns:1fr;gap:30px;padding-block:48px 45px}.hero h1{font-size:57px}.hero-side{padding:23px}.hero .headline{font-size:27px}.hero-copy{margin-block:17px 22px}.grid{grid-template-columns:1fr;gap:19px}.projects-head{align-items:flex-start;flex-direction:column;gap:9px}.about{grid-template-columns:1fr;gap:28px;margin-top:50px}.skills{gap:16px}.footer{min-height:110px}.project-body{padding:19px}.project h3{font-size:23px}.visual{aspect-ratio:16/10}.actions .btn{font-size:14px;padding:11px 15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap nav" aria-label="Main navigation"><a href="#" class="brand">Akshiti Patre</a><div class="navlinks"><a href="#projects">Projects</a><a href="#about">About & skills</a><a href="https://github.com/LaraaaaCroftttt" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></nav></header>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="name">
+  <div>
+    <p class="eyebrow">BUSINESS &amp; ENGINEERING · REGENSBURG, GERMANY</p>
+    <h1 id="name">Akshiti Patre.</h1>
+    <p class="headline">Connecting industrial operations with data, technology and business thinking.</p>
+    <p class="hero-copy">I study Business &amp; Engineering and have practical experience in automotive electronics purchasing, supplier coordination, demand and capacity management. My portfolio explores how analytical tools and engineering methods can improve visibility, planning and decision-making.</p>
+    <div class="actions"><a class="btn primary" href="#projects">Explore all 10 projects <span aria-hidden="true">↓</span></a><a class="btn" href="https://github.com/LaraaaaCroftttt" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a></div>
+  </div>
+  <aside class="hero-side" aria-label="Professional focus">
+    <h2>Industrial &amp; business analytics</h2>
+    <dl class="facts"><div><dt>Education</dt><dd>B.Eng. Business &amp; Engineering, THWS<br>Expected graduation: March 2027</dd></div><div><dt>Experience</dt><dd>Automotive electronics purchasing &amp; demand and capacity management at Schaeffler</dd></div><div><dt>Focus</dt><dd>Supply chain, operations, ERP, business intelligence and automation</dd></div></dl>
+  </aside>
+</section>
+<section class="section" id="projects" aria-labelledby="projects-title">
+  <div class="projects-head"><div><h2 id="projects-title">Selected projects</h2><p class="section-lead">A portfolio of practical business and engineering case studies, with code, dashboards, models and documentation on GitHub.</p></div><span class="project-count" id="project-count" aria-live="polite">10 projects</span></div>
+  <div class="filters" aria-label="Filter projects" hidden><button type="button" data-filter="All" aria-pressed="true">All projects</button><button type="button" data-filter="Supply chain" aria-pressed="false">Supply chain</button><button type="button" data-filter="Business analytics" aria-pressed="false">Business analytics</button><button type="button" data-filter="Engineering" aria-pressed="false">Engineering</button></div>
+  <div class="grid">
+  <article class="project" data-category="Supply chain">
+      <a class="visual" href="https://github.com/LaraaaaCroftttt/Manufacturing-ERP-MRP-Simulator/blob/main/Dashboard.png" target="_blank" rel="noopener noreferrer" aria-label="View Manufacturing ERP &amp; MRP screenshot on GitHub">
+        <img src="https://github.com/LaraaaaCroftttt/Manufacturing-ERP-MRP-Simulator/raw/main/Dashboard.png" alt="Manufacturing ERP &amp; MRP project screenshot" loading="lazy" decoding="async">
+        <span class="image-fallback" hidden>Open the project screenshot on GitHub ↗</span>
+      </a>
+      <div class="project-body">
+        <p class="category">Supply chain</p>
+        <h3>Manufacturing ERP &amp; MRP</h3>
+        <p class="tech">Python · SQLite · Streamlit</p>
+        <p class="description">A time-phased material planning workbench that links multi-level bills of materials, inventory netting, purchase orders and supplier delays.</p>
+        <p class="result">Modelled 13 materials and 4 suppliers across 12 weeks; combined disruptions increased expedite exceptions from 10 to 22.</p>
+        <a class="project-link" href="https://github.com/LaraaaaCroftttt/Manufacturing-ERP-MRP-Simulator" target="_blank" rel="noopener noreferrer">Explore project on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+<article class="project" data-category="Engineering">
+      <a class="visual" href="https://github.com/LaraaaaCroftttt/Industrial-Predictive-Maintenance/blob/main/Machine-Risk-Dashboard.png" target="_blank" rel="noopener noreferrer" aria-label="View Industrial Predictive Maintenance screenshot on GitHub">
+        <img src="https://github.com/LaraaaaCroftttt/Industrial-Predictive-Maintenance/raw/main/Machine-Risk-Dashboard.png" alt="Industrial Predictive Maintenance project screenshot" loading="lazy" decoding="async">
+        <span class="image-fallback" hidden>Open the project screenshot on GitHub ↗</span>
+      </a>
+      <div class="project-body">
+        <p class="category">Engineering</p>
+        <h3>Industrial Predictive Maintenance</h3>
+        <p class="tech">Python · scikit-learn · Power BI</p>
+        <p class="description">A machine learning screening pipeline comparing logistic regression and random forest, with a reporting dashboard for simulated machine conditions.</p>
+        <p class="result">Evaluated 3,840 fictional historical observations; the latest illustrative review flagged 5 of 16 machines.</p>
+        <a class="project-link" href="https://github.com/LaraaaaCroftttt/Industrial-Predictive-Maintenance" target="_blank" rel="noopener noreferrer">Explore project on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+<article class="project" data-category="Supply chain">
+      <a class="visual" href="https://github.com/LaraaaaCroftttt/Supplier-Demand-Capacity-Simulator/blob/main/Dashboard.png" target="_blank" rel="noopener noreferrer" aria-label="View Supplier Demand &amp; Capacity Planner screenshot on GitHub">
+        <img src="https://github.com/LaraaaaCroftttt/Supplier-Demand-Capacity-Simulator/raw/main/Dashboard.png" alt="Supplier Demand &amp; Capacity Planner project screenshot" loading="lazy" decoding="async">
+        <span class="image-fallback" hidden>Open the project screenshot on GitHub ↗</span>
+      </a>
+      <div class="project-body">
+        <p class="category">Supply chain</p>
+        <h3>Supplier Demand &amp; Capacity Planner</h3>
+        <p class="tech">Python · Pandas · Streamlit</p>
+        <p class="description">An interactive planning simulator comparing demand, supply capacity, backlog and component-level exposure under different scenarios.</p>
+        <p class="result">A simulated 15% capacity increase reduced closing backlog from 67,153 to 11,068 units.</p>
+        <a class="project-link" href="https://github.com/LaraaaaCroftttt/Supplier-Demand-Capacity-Simulator" target="_blank" rel="noopener noreferrer">Explore project on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+<article class="project" data-category="Supply chain">
+      <a class="visual" href="https://github.com/LaraaaaCroftttt/supplier-performance-powerbi/blob/main/screenshots/01-executive-overview.png" target="_blank" rel="noopener noreferrer" aria-label="View Supplier Performance &amp; Risk Intelligence screenshot on GitHub">
+        <img src="https://github.com/LaraaaaCroftttt/supplier-performance-powerbi/raw/main/screenshots/01-executive-overview.png" alt="Supplier Performance &amp; Risk Intelligence project screenshot" loading="lazy" decoding="async">
+        <span class="image-fallback" hidden>Open the project screenshot on GitHub ↗</span>
+      </a>
+      <div class="project-body">
+        <p class="category">Supply chain</p>
+        <h3>Supplier Performance &amp; Risk Intelligence</h3>
+        <p class="tech">Power BI · DAX · Power Query</p>
+        <p class="description">A procurement dashboard bringing supplier performance, risk signals and spend analysis together for structured supplier reviews.</p>
+        <p class="result">Executive overview, supplier performance, risk intelligence and spend analysis.</p>
+        <a class="project-link" href="https://github.com/LaraaaaCroftttt/supplier-performance-powerbi" target="_blank" rel="noopener noreferrer">Explore project on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+<article class="project" data-category="Supply chain">
+      <a class="visual" href="https://github.com/LaraaaaCroftttt/procurement-automation-knime/blob/main/screenshots/workflow.png" target="_blank" rel="noopener noreferrer" aria-label="View Procurement Workflow Automation screenshot on GitHub">
+        <img src="https://github.com/LaraaaaCroftttt/procurement-automation-knime/raw/main/screenshots/workflow.png" alt="Procurement Workflow Automation project screenshot" loading="lazy" decoding="async">
+        <span class="image-fallback" hidden>Open the project screenshot on GitHub ↗</span>
+      </a>
+      <div class="project-body">
+        <p class="category">Supply chain</p>
+        <h3>Procurement Workflow Automation</h3>
+        <p class="tech">KNIME · ETL · Data Quality</p>
+        <p class="description">A procurement data pipeline for integrating source records, identifying duplicates, validating quality and producing exception and supplier reports.</p>
+        <p class="result">Shows a repeatable workflow from data preparation to exception reporting.</p>
+        <a class="project-link" href="https://github.com/LaraaaaCroftttt/procurement-automation-knime" target="_blank" rel="noopener noreferrer">Explore project on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+<article class="project" data-category="Supply chain">
+      <a class="visual" href="https://github.com/LaraaaaCroftttt/Supply-Chain-Risk-Analytics/blob/main/risk_dashboard.png" target="_blank" rel="noopener noreferrer" aria-label="View Supply Chain Risk Analytics screenshot on GitHub">
+        <img src="https://github.com/LaraaaaCroftttt/Supply-Chain-Risk-Analytics/raw/main/risk_dashboard.png" alt="Supply Chain Risk Analytics project screenshot" loading="lazy" decoding="async">
+        <span class="image-fallback" hidden>Open the project screenshot on GitHub ↗</span>
+      </a>
+      <div class="project-body">
+        <p class="category">Supply chain</p>
+        <h3>Supply Chain Risk Analytics</h3>
+        <p class="tech">Python · SQL · SQLite</p>
+        <p class="description">An analytical solution to explore inventory and supplier risks, monitor performance and support replenishment decisions.</p>
+        <p class="result">Combines reproducible SQL queries and Python analysis with risk visualizations.</p>
+        <a class="project-link" href="https://github.com/LaraaaaCroftttt/Supply-Chain-Risk-Analytics" target="_blank" rel="noopener noreferrer">Explore project on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+<article class="project" data-category="Business analytics">
+      <a class="visual" href="https://github.com/LaraaaaCroftttt/-Ecommerce-Profitability-Analytics/blob/main/Dashboard.png" target="_blank" rel="noopener noreferrer" aria-label="View European E-Commerce Profitability screenshot on GitHub">
+        <img src="https://github.com/LaraaaaCroftttt/-Ecommerce-Profitability-Analytics/raw/main/Dashboard.png" alt="European E-Commerce Profitability project screenshot" loading="lazy" decoding="async">
+        <span class="image-fallback" hidden>Open the project screenshot on GitHub ↗</span>
+      </a>
+      <div class="project-body">
+        <p class="category">Business analytics</p>
+        <h3>European E-Commerce Profitability</h3>
+        <p class="tech">Tableau · Data Visualization</p>
+        <p class="description">A commercial analytics dashboard exploring sales, contribution, returns and market-level profitability across Europe.</p>
+        <p class="result">Analyses 1,200 transactions to compare product and market performance.</p>
+        <a class="project-link" href="https://github.com/LaraaaaCroftttt/-Ecommerce-Profitability-Analytics" target="_blank" rel="noopener noreferrer">Explore project on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+<article class="project" data-category="Business analytics">
+      <a class="visual" href="https://github.com/LaraaaaCroftttt/Financial-Planning-Forecasting-Excel/blob/main/Dashboard.png" target="_blank" rel="noopener noreferrer" aria-label="View Financial Planning &amp; Forecasting screenshot on GitHub">
+        <img src="https://github.com/LaraaaaCroftttt/Financial-Planning-Forecasting-Excel/raw/main/Dashboard.png" alt="Financial Planning &amp; Forecasting project screenshot" loading="lazy" decoding="async">
+        <span class="image-fallback" hidden>Open the project screenshot on GitHub ↗</span>
+      </a>
+      <div class="project-body">
+        <p class="category">Business analytics</p>
+        <h3>Financial Planning &amp; Forecasting</h3>
+        <p class="tech">Excel · Financial Modelling</p>
+        <p class="description">An Excel financial model connecting historical profit and loss, 2027 projections, scenario modelling and an executive dashboard.</p>
+        <p class="result">Supports comparison of forecast assumptions and illustrative financial outcomes.</p>
+        <a class="project-link" href="https://github.com/LaraaaaCroftttt/Financial-Planning-Forecasting-Excel" target="_blank" rel="noopener noreferrer">Explore project on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+<article class="project" data-category="Engineering">
+      <a class="visual" href="https://github.com/LaraaaaCroftttt/Industrial-Sensor-Mounting-Bracket-AutoCAD/blob/main/Bracket-3D.png" target="_blank" rel="noopener noreferrer" aria-label="View Industrial Sensor Mounting Bracket screenshot on GitHub">
+        <img src="https://github.com/LaraaaaCroftttt/Industrial-Sensor-Mounting-Bracket-AutoCAD/raw/main/Bracket-3D.png" alt="Industrial Sensor Mounting Bracket project screenshot" loading="lazy" decoding="async">
+        <span class="image-fallback" hidden>Open the project screenshot on GitHub ↗</span>
+      </a>
+      <div class="project-body">
+        <p class="category">Engineering</p>
+        <h3>Industrial Sensor Mounting Bracket</h3>
+        <p class="tech">AutoCAD · 3D CAD · Technical Drawing</p>
+        <p class="description">A conceptual sensor mounting bracket developed through solid modelling, engineering detailing and geometric property analysis.</p>
+        <p class="result">Includes a 3D model and dimensioned orthographic technical drawings.</p>
+        <a class="project-link" href="https://github.com/LaraaaaCroftttt/Industrial-Sensor-Mounting-Bracket-AutoCAD" target="_blank" rel="noopener noreferrer">Explore project on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+<article class="project" data-category="Engineering">
+      <a class="visual" href="https://github.com/LaraaaaCroftttt/Industrial-Production-OEE-Analyzer/blob/main/Screenshot.png" target="_blank" rel="noopener noreferrer" aria-label="View Industrial Production &amp; OEE Analyzer screenshot on GitHub">
+        <img src="https://github.com/LaraaaaCroftttt/Industrial-Production-OEE-Analyzer/raw/main/Screenshot.png" alt="Industrial Production &amp; OEE Analyzer project screenshot" loading="lazy" decoding="async">
+        <span class="image-fallback" hidden>Open the project screenshot on GitHub ↗</span>
+      </a>
+      <div class="project-body">
+        <p class="category">Engineering</p>
+        <h3>Industrial Production &amp; OEE Analyzer</h3>
+        <p class="tech">C · CSV · Manufacturing KPIs</p>
+        <p class="description">A C program calculating overall equipment effectiveness and comparing machine and shift performance from production records.</p>
+        <p class="result">Calculates availability, performance and quality KPIs and produces CSV reports.</p>
+        <a class="project-link" href="https://github.com/LaraaaaCroftttt/Industrial-Production-OEE-Analyzer" target="_blank" rel="noopener noreferrer">Explore project on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+<section id="about" class="section about">
+  <div><h2>About me</h2><p class="about-copy">My interest lies where business processes meet engineering. Through my industrial experience, I have worked with procurement, supplier communication and planning-related data. I use these independent portfolio projects to develop my technical skills and translate business questions into practical, understandable analyses.</p><p class="about-copy">I am interested in roles across business analytics, supply chain, purchasing, operations and digital transformation.</p></div>
+  <div><h2>Skills &amp; tools</h2><div class="skills"><div class="skill-group"><h3>Data &amp; programming</h3><p>Python, SQL, SQLite, C, Pandas, scikit-learn</p></div><div class="skill-group"><h3>Business intelligence</h3><p>Power BI, DAX, Power Query, Tableau, Excel, Plotly</p></div><div class="skill-group"><h3>Industrial &amp; business</h3><p>Procurement, supplier management, demand and capacity planning, ERP concepts</p></div><div class="skill-group"><h3>Engineering &amp; automation</h3><p>AutoCAD, KNIME, Streamlit, data workflows</p></div></div></div>
+</section>
+<p class="note">These are independent educational portfolio projects, not employer deliverables. Simulated scenarios and results are illustrative, not verified operational or financial outcomes. Each repository documents its methods, assumptions and sources where applicable.</p>
+</main>
+<footer><div class="wrap footer"><div><strong>Akshiti Patre</strong><p>Business &amp; Engineering portfolio</p></div><a href="https://github.com/LaraaaaCroftttt?tab=repositories" target="_blank" rel="noopener noreferrer">View GitHub repositories ↗</a></div></footer>
+<script>
+(function(){
+const projects=[...document.querySelectorAll('.project')], buttons=[...document.querySelectorAll('[data-filter]')], count=document.getElementById('project-count');
+document.querySelector('.filters').hidden=false;
+buttons.forEach(button=>button.addEventListener('click',()=>{const category=button.dataset.filter;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));let visible=0;projects.forEach(p=>{p.hidden=category!=='All'&&p.dataset.category!==category;if(!p.hidden)visible++});count.textContent=visible+' project'+(visible===1?'':'s');}));
+document.querySelectorAll('.visual img').forEach(img=>{const fallback=()=>{img.hidden=true;img.nextElementSibling.hidden=false};img.addEventListener('error',fallback);if(img.complete&&!img.naturalWidth)fallback();});
+})();
+</script>
+</body></html>
